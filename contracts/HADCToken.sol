@@ -6,12 +6,11 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 
 /**
  * @title HADCToken
- * @dev A simple ERC20 token for the HADC coding challenge
- * @author Abdelrahman Aljabali
+ * @dev A simple ERC20 token
  */
 contract HADCToken is ERC20, Ownable {
     uint8 private constant DECIMALS = 18;
-    uint256 private constant INITIAL_SUPPLY = 1000000 * 10**DECIMALS; // 1 million tokens
+    uint256 private constant INITIAL_SUPPLY = 1000000 * 10**DECIMALS;
 
     constructor() ERC20("HADC Token", "HADC") Ownable(msg.sender) {
         _mint(msg.sender, INITIAL_SUPPLY);

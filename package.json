@@ -1,15 +1,13 @@
 {
-  "name": "hadc-smart-contract-challenge",
+  "name": "hadc-smart-contract",
   "version": "1.0.0",
-  "description": "HADC Smart Contract Coding Challenge - ERC20 Token Deployment",
+  "description": "HADC Smart Contract - ERC20 Token Deployment",
   "author": "Abdelrahman Aljabali",
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
-    "deploy:amoy": "hardhat run scripts/deploy.js --network amoy",
     "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
-    "test-transfer": "hardhat run scripts/testTransfer.js",
-    "verify": "hardhat verify"
+    "test-transfer": "hardhat run scripts/testTransfer.js --network sepolia"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
@@ -24,6 +22,7 @@
     "@types/chai": "^4.2.0",
     "@types/mocha": "^10.0.10",
     "chai": "^4.2.0",
+    "dotenv": "^17.2.3",
     "ethers": "^5.7.0",
     "hardhat": "^2.19.0",
     "hardhat-gas-reporter": "^1.0.8",
